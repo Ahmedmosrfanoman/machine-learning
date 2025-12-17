@@ -1,0 +1,115 @@
+
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins" , sans-serif;
+
+ }
+.page-login{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: white;
+  width: 100%;
+  border-radius: 15px;
+
+
+  padding: 20px;
+  box-sizing: border-box;
+}
+.page-login h1{
+  font-size: 35px;
+  text-align: center;
+
+}
+.form-box{
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+.form-container{
+  background-color: rgb(80, 112, 255);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+  width: 30%;
+}
+.page-login .input-login,.page-login .password-login  {
+  position: relative;
+
+  width: 100%;
+  height: 50px;
+  margin: 20px 0;
+  
+}
+.password-login input,.input-login input{
+  width: 100%;
+  height: 100%;
+  padding-left: 15px;
+  padding-right: 50px;
+  background-color: transparent;
+  outline: none;
+  border: 2px solid rg(225, 225, 225, 0);
+  border-radius: 40px;
+  box-sizing: border-box;
+  font-size: 16px;
+  color: #000;
+}
+.input-login i , .password-login i{
+  position: absolute;
+  right: 15px;
+  top: 35%;
+  transform: translate(-50%);
+  font-size: 20px;
+}
+.page-login ,.remember-login{
+  display: flex;
+  font-size: 19px;
+  margin: -15px 0 15px;
+}
+.remember-login label input{
+  margin-top: 18px;
+  accent-color: #fff;
+  margin-right: 5px;
+}
+.remember-login a{
+  
+  text-decoration: none;
+}
+.remember-login a:hover{
+  text-decoration: underline;
+}
+.page-login button{
+  width: 100%;
+  height: 45px;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+.page-login .Register{
+font-size: 15px;
+text-align: center;
+margin: 20px 0px 15px;
+}
+.Register p a{
+  text-decoration: none;
+}
+.Register p a:hover{
+  text-decoration: none;
+}
+ 
+
+
+
+
+
+
+
+
+
+

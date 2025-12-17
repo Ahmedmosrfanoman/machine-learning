@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link  rel="icon" type="image/png" href="https://png.pngtree.com/png-vector/20240123/ourmid/pngtree-password-reset-illustration-vector-png-image_11523468.png">
+
+    <title>  Creata Account</title>
+    <link rel="stylesheet" href="style3.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=visibility" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=visibility_off" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=visibility" />
+
+</head>
+
+<body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section id="Register">
+
+        <div class="page-login">
+            <form>
+
+                <div class="form-box">
+
+                    <h1>Sign Up</h1>
+                    <div class="input-login">
+                        <input type="text" required placeholder="Enter Your Name">
+                        <i class='bx bxs-user'></i>
+                    </div>
+
+                    <div class="input-login">
+                        <input type="email" required placeholder="Enter Your Email">
+                        <i class='bx bxs-envelope'></i>
+                    </div>
+
+
+
+
+
+                    <div class="password-login">
+                        <input type="password" id="password" placeholder="Enter Password">
+                        <span class="toggle-emoji" id="togglePassword">🙈</span>
+                    </div>
+
+                    <div class="password-login">
+                        <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                        <span class="toggle-emoji" id="toggleConfirmPassword">🙈</span>
+                    </div>
+
+                    <button type="submit">Create Account</button>
+
+                    <div class="Register">
+                        <p>Already have an account? <a href="#">Login</a></p>
+                    </div>
+                </div>
+            </form>
+
+        </div>
+        <!-- ربط الجافاسكريبت في آخر الصفحة -->
+    </section>
+
+
+
+
+    <script>
+        function togglePassword(inputId, emojiId) {
+            const input = document.getElementById(inputId);
+            const emoji = document.getElementById(emojiId);
+
+            emoji.addEventListener('click', () => {
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    emoji.textContent = '👁️';
+                } else {
+                    input.type = 'password';
+                    emoji.textContent = '🙈';
+                }
+            });
+        }
+
+        // تفعيل العين والقرد
+        togglePassword('password', 'togglePassword');
+        togglePassword('confirmPassword', 'toggleConfirmPassword');
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+
+</html>
